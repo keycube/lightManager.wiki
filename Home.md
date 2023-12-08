@@ -1,1 +1,3 @@
-Welcome to the lightManager wiki!
+![KeyCube Light Manager Module Logo](https://github.com/keycube/lightManager/blob/main/assets/Logo.png?raw=true)
+# Introduction
+LightManager is a light management module for all existing keycube models and sizes. It supports object-oriented programming and is fully modular to create any sequential effect or use effects such as rainbow, breathing or ripple, designed in the object-oriented paradigm to be as transparent as possible to the user.
