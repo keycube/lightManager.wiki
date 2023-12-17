@@ -48,7 +48,7 @@ Create a cube centered on the north face using the [matRot](https://github.com/k
 | No Parameter |  |  |  |  |
 
 returns : [list[list[int]]](https://docs.python.org/3/library/typing.html)
-![cube pattern centered on the top face](https://github.com/keycube/lightManager/blob/main/assets/Cube_North.png?raw=true)
+![cube pattern centered on the north face](https://github.com/keycube/lightManager/blob/main/assets/Cube_North.png?raw=true)
 
 ## createCubeSouthView(self)
 Create a cube centered on the south face using the [matRot](https://github.com/keycube/lightManager/blob/main/README.md#matrotself-matrix-n) function and the [face attributes](https://github.com/keycube/lightManager/blob/main/README.md#tf) imported when the object was created.
@@ -58,7 +58,7 @@ Create a cube centered on the south face using the [matRot](https://github.com/k
 | No Parameter |  |  |  |  |
 
 returns : [list[list[int]]](https://docs.python.org/3/library/typing.html)
-![cube pattern centered on the top face](https://github.com/keycube/lightManager/blob/main/assets/Cube_South.png?raw=true)
+![cube pattern centered on the south face](https://github.com/keycube/lightManager/blob/main/assets/Cube_South.png?raw=true)
 
 ## createCubeEastView(self)
 Create a cube centered on the east face using the [matRot](https://github.com/keycube/lightManager/blob/main/README.md#matrotself-matrix-n) function and the [face attributes](https://github.com/keycube/lightManager/blob/main/README.md#tf) imported when the object was created.
@@ -68,7 +68,7 @@ Create a cube centered on the east face using the [matRot](https://github.com/ke
 | No Parameter |  |  |  |  |
 
 returns : [list[list[int]]](https://docs.python.org/3/library/typing.html)
-![cube pattern centered on the top face](https://github.com/keycube/lightManager/blob/main/assets/Cube_East.png?raw=true)
+![cube pattern centered on the east face](https://github.com/keycube/lightManager/blob/main/assets/Cube_East.png?raw=true)
 
 ## createCubeWestView(self)
 Create a cube centered on the west face using the [matRot](https://github.com/keycube/lightManager/blob/main/README.md#matrotself-matrix-n) function and the [face attributes](https://github.com/keycube/lightManager/blob/main/README.md#tf) imported when the object was created.
@@ -78,7 +78,7 @@ Create a cube centered on the west face using the [matRot](https://github.com/ke
 | No Parameter |  |  |  |  |
 
 returns : [list[list[int]]](https://docs.python.org/3/library/typing.html)
-![cube pattern centered on the top face](https://github.com/keycube/lightManager/blob/main/assets/Cube_West.png?raw=true)
+![cube pattern centered on the west face](https://github.com/keycube/lightManager/blob/main/assets/Cube_West.png?raw=true)
 
 ## createRaimbow(self)
 Create a rainbow sequence on the north face using the [matDist](https://github.com/keycube/lightManager/blob/main/README.md#matdistself-matrix) function and the [face attributes](https://github.com/keycube/lightManager/blob/main/README.md#tf) imported when the object was created.
